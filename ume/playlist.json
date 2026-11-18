@@ -1100,6 +1100,66 @@
           "artist": "Ye",
           "videoId": "https://www.youtube.com/watch?v=Y33_F2D_Dco",
           "start": 0
+        },
+        {
+          "title": "귀엽기만 하면 안되나요?",
+          "artist": "큐티 스트리트",
+          "videoId": "https://www.youtube.com/watch?v=aanKhmeCl-s",
+          "start": 0
+        },
+        {
+          "title": "I’m Still Standing",
+          "artist": "Elton John",
+          "videoId": "https://www.youtube.com/watch?v=MJ_aPtt4U8M",
+          "start": 0
+        },
+        {
+          "title": "오빠라고 불러다오",
+          "artist": "장미하관",
+          "videoId": "https://www.youtube.com/watch?v=NJ-tUO_EOtM",
+          "start": 0
+        },
+        {
+          "title": "퇴사할게요",
+          "artist": "소연",
+          "videoId": "https://www.youtube.com/watch?v=SEU4gUmXxrk",
+          "start": 0
+        }
+      ]
+    },
+    "hamkubi": {
+      "label": "햄쿠비",
+      "artist": "햄쿠비",
+      "songs": [
+        {
+          "title": "상하이 러브 Shanghai Love 💚",
+          "artist": "햄쿠비",
+          "videoId": "https://www.youtube.com/watch?v=0eIEFjPxVzA",
+          "start": 609
+        }
+      ]
+    },
+    "mazet": {
+      "label": "마젯",
+      "artist": "마젯",
+      "songs": [
+        {
+          "title": "좋지 아니한가?",
+          "artist": "마젯",
+          "videoId": "https://www.youtube.com/watch?v=KuXSAe-Sm5o",
+          "start": 0
+        },
+        {
+          "title": "입춘",
+          "artist": "마젯",
+          "videoId": "https://www.youtube.com/watch?v=_7NIkJwT9Wg",
+          "start": 0
+        },
+        {
+          "title": "청록",
+          "artist": "마젯",
+          "videoId": "https://www.youtube.com/watch?v=FtQ2ENtdXAY",
+          "start": 0
         }
       ]
     }
