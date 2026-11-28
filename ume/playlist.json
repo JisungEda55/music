@@ -80,6 +80,12 @@
           "artist": "아야츠노 유니",
           "videoId": "https://www.youtube.com/watch?v=_iNHQuaKuig",
           "start": 0
+        },
+        {
+          "title": "퇴사할게요",
+          "artist": "아야츠노 유니",
+          "videoId": "https://www.youtube.com/watch?v=GapgHXOgSLI",
+          "start": 0
         }
       ]
     },
@@ -1124,6 +1130,60 @@
           "artist": "소연",
           "videoId": "https://www.youtube.com/watch?v=SEU4gUmXxrk",
           "start": 0
+        },
+        {
+          "title": "아 줴줴이",
+          "artist": "슝작1",
+          "videoId": "https://www.youtube.com/watch?v=pVYHi6xmldA",
+          "start": 0
+        },
+        {
+          "title": "펭귄 댄스",
+          "artist": "포포포포",
+          "videoId": "https://www.youtube.com/watch?v=sT3a6NKtPJM",
+          "start": 0
+        },
+        {
+          "title": "마리골드 라이브",
+          "artist": "아이묭",
+          "videoId": "https://www.youtube.com/watch?v=H8EqIAJXl7s",
+          "start": 0
+        },
+        {
+          "title": "一笑江湖 - 闻人听書",
+          "artist": "나루토 챌린지",
+          "videoId": "https://www.youtube.com/watch?v=DQcEIXSKLIg",
+          "start": 0
+        },
+        {
+          "title": "가을이 오면",
+          "artist": "이문세",
+          "videoId": "https://www.youtube.com/watch?v=k86b7E8ZVZ0",
+          "start": 0
+        },
+        {
+          "title": "응급실",
+          "artist": "KBS 라이브",
+          "videoId": "https://www.youtube.com/watch?v=wHq4m6KrfnA",
+          "start": 0
+        },
+        {
+          "title": "Blue",
+          "artist": "BOL4",
+          "videoId": "https://www.youtube.com/watch?v=nDBK2k0FwB8",
+          "start": 0
+        },
+        {
+          "title": "따잇하는 재미",
+          "artist": "기타",
+          "videoId": "https://www.youtube.com/watch?v=m86NdkAoCV4",
+          "start": 0
+        },
+        {
+          "title": "Hello How are you ✿ ハロ/ハワユ",
+          "artist": "묘야",
+          "videoId": "https://www.youtube.com/watch?v=UkE3xi8oOjs",
+          "start": 0
         }
       ]
     },
@@ -1136,6 +1196,12 @@
           "artist": "햄쿠비",
           "videoId": "https://www.youtube.com/watch?v=0eIEFjPxVzA",
           "start": 609
+        },
+        {
+          "title": "モニタリング (모니터링)",
+          "artist": "햄쿠비",
+          "videoId": "https://www.youtube.com/watch?v=AY9lBvlGprs",
+          "start": 0
         }
       ]
     },
@@ -1159,6 +1225,84 @@
           "title": "청록",
           "artist": "마젯",
           "videoId": "https://www.youtube.com/watch?v=FtQ2ENtdXAY",
+          "start": 0
+        }
+      ]
+    },
+    "sweetrena": {
+      "label": "달콤레나",
+      "artist": "달콤레나",
+      "songs": [
+        {
+          "title": "빌려온 고양이",
+          "artist": "달콤레나",
+          "videoId": "https://www.youtube.com/watch?v=TZ-K39u2Vy0",
+          "start": 0
+        },
+        {
+          "title": "러시안 룰렛",
+          "artist": "달콤레나",
+          "videoId": "https://www.youtube.com/watch?v=8xmsh7iyE-8",
+          "start": 0
+        },
+        {
+          "title": "Give Love",
+          "artist": "달콤레나",
+          "videoId": "https://www.youtube.com/watch?v=yaYX8Do_K_Y",
+          "start": 0
+        }
+      ]
+    },
+    "yumdda": {
+      "label": "염따",
+      "artist": "염따",
+      "songs": [
+        {
+          "title": "더콰이엇",
+          "artist": "염따",
+          "videoId": "https://www.youtube.com/watch?v=7MODeDvJFw4",
+          "start": 0
+        },
+        {
+          "title": "IE러니",
+          "artist": "염따",
+          "videoId": "https://www.youtube.com/watch?v=fejayeoEnkE",
+          "start": 0
+        },
+        {
+          "title": "ZOOM",
+          "artist": "염따",
+          "videoId": "https://www.youtube.com/watch?v=C72lPb-34Xc",
+          "start": 0
+        },
+        {
+          "title": "새벽에 잠깐이라도 좋아",
+          "artist": "염따",
+          "videoId": "https://www.youtube.com/watch?v=Dw_FL-xwAEw",
+          "start": 0
+        },
+        {
+          "title": "돈 Call Me",
+          "artist": "염따",
+          "videoId": "https://www.youtube.com/watch?v=eC-MWUaOMfw",
+          "start": 0
+        },
+        {
+          "title": "아마두",
+          "artist": "염따",
+          "videoId": "https://www.youtube.com/watch?v=A5nzvyP6Zd8",
+          "start": 0
+        },
+        {
+          "title": "Amanda",
+          "artist": "염따",
+          "videoId": "https://www.youtube.com/watch?v=Nj2dWCoS6YQ",
+          "start": 0
+        },
+        {
+          "title": "좋아한다니까",
+          "artist": "염따",
+          "videoId": "https://www.youtube.com/watch?v=DN-brUZElEE",
           "start": 0
         }
       ]
